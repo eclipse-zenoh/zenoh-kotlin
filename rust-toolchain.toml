@@ -2,4 +2,4 @@
 # zenoh-flat-jni's own rust-toolchain.toml, because that is what has to compile
 # when eclipse-zenoh/ci's lockfile sync rectifies the lockfile here.
 [toolchain]
-channel = "1.97.1"
+channel = "1.100.1"
